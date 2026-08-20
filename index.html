@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador de entrega</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<main class="contenedor">
+
+  <section id="pantalla1">
+
+    <div class="cabecera">
+      <h1>Actividad integradora</h1>
+    </div>
+
+    <div class="contenido">
+
+      <p>
+        La <strong>actividad integradora</strong> es una instancia de práctica
+        para que los estudiantes puedan familiarizarse con el proceso
+        de entrega de trabajos.
+      </p>
+
+      <p>
+        Esta actividad es solamente una simulación.
+        El archivo seleccionado no será enviado.
+      </p>
+
+      <button onclick="mostrarPantalla(2)">
+        Actividad integradora
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <section id="pantalla2" class="oculto">
+
+    <div class="panel">
+
+      <p>
+        <strong>Cierre:</strong>
+        lunes, 24 de agosto, 23:59
+      </p>
+
+      <hr>
+
+      <p>
+        Para completar esta práctica deberá seleccionar
+        un archivo desde su computadora.
+      </p>
+
+    </div>
+
+    <h2>Estado de la entrega</h2>
+
+    <table>
+
+      <tr>
+        <th>Estado de la entrega</th>
+        <td id="estadoEntrega">
+          Todavía no se han realizado envíos
+        </td>
+      </tr>
+
+      <tr>
+        <th>Estado de la calificación</th>
+        <td>Sin calificar</td>
+      </tr>
+
+      <tr>
+        <th>Tiempo restante</th>
+        <td>4 días 7 horas</td>
+      </tr>
+
+    </table>
+
+    <button onclick="mostrarPantalla(3)">
+      Agregar entrega
+    </button>
+
+  </section>
+
+
+  <section id="pantalla3" class="oculto">
+
+    <div class="panel">
+
+      <p>
+        <strong>Cierre:</strong>
+        lunes, 24 de agosto, 23:59
+      </p>
+
+    </div>
+
+    <h2>Agregar entrega</h2>
+
+    <p>Archivos enviados</p>
+
+    <div class="zona-archivo">
+
+      <input
+        type="file"
+        id="archivo"
+        accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.png"
+      >
+
+      <p>
+        Puede seleccionar un archivo para añadirlo
+      </p>
+
+    </div>
+
+    <button onclick="guardarEntrega()">
+      Guardar cambios
+    </button>
+
+    <button
+      class="secundario"
+      onclick="mostrarPantalla(2)"
+    >
+      Cancelar
+    </button>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
